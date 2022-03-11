@@ -3,7 +3,7 @@ Welcome to the foreign-structures wiki!
 Convert strings such as this
 ```java
 public final static String ETHHDR = """
-		native struct {
+		big struct {
 			byte dst[6];  /* destination eth addr */
 			byte src[6];  /* source ether addr    */
 			int16 type;   /* packet type ID field */
@@ -21,7 +21,7 @@ public final static GroupLayout ETHHDR_LAYOUT = structLayout(
 or as input this
 ```java
 public final static String IP4 = """
-		native struct ip4 {
+		big struct ip4 {
 			int8 	ihl:4,
 					version:4;
 			int8 	tos;
