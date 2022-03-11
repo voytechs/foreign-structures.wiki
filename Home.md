@@ -13,8 +13,8 @@ public final static String ETHHDR = """
 to `MemoryLayouts` such as this
 ```java
 public final static GroupLayout ETHHDR_LAYOUT = structLayout(
-		sequenceLayout(6, valueLayout(8, nativeOrder())).withName("dst"),
-		sequenceLayout(6, valueLayout(8, nativeOrder())).withName("src"),
+		sequenceLayout(6, valueLayout(8, BIG_ENDIAN)).withName("dst"),
+		sequenceLayout(6, valueLayout(8, BIG_ENDIAN)).withName("src"),
 		valueLayout(16, BIG_ENDIAN).withName("type")
 );
 ```
