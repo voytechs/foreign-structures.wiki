@@ -23,7 +23,7 @@ or as input this
 public final static String IP4 = """
 		big struct ip4 {
 			int8 	ihl:4,
-					version:4;
+				version:4;
 			int8 	tos;
 			int16	tot_len;
 			int16	id;
